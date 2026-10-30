@@ -1,0 +1,136 @@
+slug,name,url,category,identity,cadence,status,priority,notes
+tcec,TCEC — Top Chess Engine Championship,https://tcec-chess.com,chess,handle,seasons year-round,active,p1,Season 29 live; submission closes at end of current event; UCI multicore required
+ccrl,CCRL computer chess rating lists,https://www.computerchess.org.uk/ccrl/,chess,handle,continuous,todo,p1,Submit compiled engine via TalkChess; permanent public Elo at 40/15 + 40/4 + bullet
+cegt,CEGT — Chess Engines Grand Tournament,http://www.cegt.net,chess,handle,continuous,todo,p1,40/40 + 40/20 + blitz lists; 2.2M+ games; submission via CEGT team on TalkChess
+ipon,IPON chess engine rating list,https://iponchess.blogspot.com,chess,handle,continuous,todo,p2,Hungarian amateur list; hobby-engine friendly
+lichess-bots,Lichess bot accounts,https://lichess.org/api#tag/Bots,chess,handle,24/7 rated ladder,todo,p1,lichess-bot bridge; bullet-friendly for searchless engine; per-variant ladders
+fishtest,Stockfish Fishtest,https://tests.stockfishchess.org/tests,chess,handle,continuous,todo,p1,Contribute CPU for credit; SPRT-test own ideas vs Stockfish
+openbench,OpenBench distributed testing,https://github.com/AndyGrant/OpenBench,chess,handle,continuous,todo,p2,Open SPRT network; host testers for latent-oracle patch batches
+icga-wccc,ICGA World Computer Chess Championship,https://icga.org,chess,kyc,event-based,todo,p3,CG 2026 held June in Maastricht; watch for next WCCC call; real team attribution
+chesscom-ccc,Chess.com Computer Chess Championship,,chess,handle,dormant,dormant,,Ran 2018-2019; ignore
+battlesnake,Battlesnake,https://play.battlesnake.com,bot-game,handle,arena 24/7 + tournaments,todo,p1,HTTP snakes in any language; arena active (Standard Oct 2026); annual champs
+codecup,CodeCup,https://www.codecup.nl,bot-game,handle,annual fall-spring,todo,p1,Dutch olympiad game-AI contest since 2002; test round Oct 31 2026; new game each year
+icfp-contest,ICFP Programming Contest,https://icfpcontest2026.com,algo,handle,annual july,todo,p1,Legendary 72h open team contest; 2026 ran Jul 24-27; Rust/C++ territory
+ahc,AtCoder Heuristic Contest,https://atcoder.jp/contests/,algo,handle,monthly,active,p1,Long-format heuristic optimization; AHC074 ran Oct 30 2026; feeds World Tour Finals
+universal-cup,Universal Cup,https://qoj.ac,algo,handle,weekly,todo,p2,ICPC-style team GP; persistent team rating
+open-cup,Open Cup,https://opencup.ru,algo,handle,biweekly sundays,todo,p2,Open ICPC-style GP series since 2013
+usaco,USACO open contests,http://www.usaco.org,algo,handle,seasonal dec-mar,todo,p2,Open worldwide online; camps/prizes US-only
+coci,COCI — Croatian Open Competition in Informatics,https://hsin.hr/coci/,algo,handle,seasonal oct-mar,todo,p3,Open online rounds
+nethack-challenge,NetHack Challenge,https://www.aicrowd.com/challenges,rl-sim,handle,annual,todo,p2,RL agents play NetHack at scale; AIcrowd/NeurIPS umbrella
+lux-ai,Lux AI Challenge,https://www.kaggle.com,rl-sim,handle,seasonal,todo,p2,Kaggle flagship multi-season sim comp
+rlbot,RLBot — Rocket League bots,https://github.com/RLBot/RLBot,bot-game,handle,community events,todo,p3,Python/C++ bot framework; community tournaments
+pokemon-showdown,Pokemon Showdown bots,https://pokemonshowdown.com,bot-game,handle,24/7,todo,p3,Bot accounts battle on the sim ladder
+ogs-bots,OGS Go bot accounts,https://online-go.com,bot-game,handle,24/7,todo,p3,Register Go engine via GTP bridge; ranked ladders
+ieee-cog,IEEE CoG / CIG competitions,https://cogconference.org,bot-game,handle,annual aug,todo,p2,Umbrella: FightingICE + microRTS + Bot Bowl + ViZDoom
+baekjoon,Baekjoon Online Judge + solved.ac,https://www.acmicpc.net,algo,handle,continuous,todo,p2,Korean giant judge; solved.ac tier rating Bronze-Ruby; solved.ac companion site
+yukicoder,yukicoder,https://yukicoder.me,algo,handle,continuous + contests,todo,p3,Japanese judge; continuous rating; quirky hard problems
+everybody-codes,Everybody Codes,https://everybody.codes,algo,handle,year-round,todo,p2,AoC-style story puzzles; global points ladder
+code-golf,code.golf,https://code.golf,golf,handle,continuous,todo,p3,Per-hole byte leaderboards; 40+ languages incl. Rust
+imc-prosperity,IMC Prosperity,https://prosperity.imc.com,quant,handle,annual april,todo,p1,Algorithmic trading challenge; P4 ran Apr 14-30 2026; next Apr 2027; market-making rounds
+worldquant-brain,WorldQuant BRAIN,https://platform.worldquant.com/brain,quant,handle,continuous,todo,p2,Alpha simulation platform; climb consultant tiers
+crunchdao,CrunchDAO,https://www.crunchdao.com,quant,handle,continuous,todo,p3,Continuous quant + adversarial ML tournaments
+cryptohack,CryptoHack,https://cryptohack.org,ctf,handle,continuous,todo,p2,Crypto challenges; points leaderboard
+hackthebox,Hack The Box,https://www.hackthebox.com,ctf,handle,continuous + events,todo,p2,Pwn/rev with global rank ladder
+ctftime,CTFtime circuit,https://ctftime.org,ctf,handle,weekly events,todo,p2,Umbrella for ranked CTFs: DEF CON quals + Google CTF + more
+crucible,Crucible (Dreadnode),https://crucible.dreadnode.io,ctf,handle,continuous,todo,p1,AI-security CTF: prompt injection + model exfil + agent defense; persistent points
+hackaprompt,HackAPrompt,https://hackaprompt.com,ctf,handle,seasonal,todo,p2,Prompt-hacking competition with prize pools
+gandalf,Gandalf (Lakera),https://gandalf.lakera.ai,ctf,handle,continuous,todo,p3,Prompt-extraction game; public leaderboard
+foldit,Foldit,https://fold.it,science,handle,continuous,todo,p3,Protein-design puzzles; real biochemistry impact
+aimo-prize,AIMO Prize — AI Mathematical Olympiad,https://aimoprize.com,data,kyc,rounds 2024-2027,todo,p2,$10M+ purse; rounds hosted on Kaggle; ID for payout
+tianchi,Tianchi (Alibaba),https://tianchi.aliyun.com,data,kyc,continuous,todo,p3,Real-name for ranked comps
+signate,SIGNATE,https://signate.jp,data,kyc,continuous,todo,p3,Japan's Kaggle; ID for prizes
+machinehack,MachineHack,https://www.machinehack.com,data,kyc,continuous,todo,p3,India-based ML hackathons
+grand-challenge,Grand Challenge,https://grand-challenge.org,hub,kyc,continuous,todo,p3,Medical-imaging ML challenge hub
+codabench,CodaBench,https://www.codabench.org,hub,kyc,continuous,todo,p3,AutoML + NeurIPS-track challenge infrastructure
+neurips-track,NeurIPS Competition Track,https://blog.neurips.cc/2026/07/28/neurips-2026-competitions-announced/,hub,handle,annual dec,active,p1,16 comps for 2026 (RealPDE + QuantiPhy + sample-efficiency RL); KYC only for winners
+aicrowd,AIcrowd,https://www.aicrowd.com/challenges,hub,handle,continuous,active,p1,ARC White-Box Estimation 2026 live now ($150k+); NetHack + NeurIPS comps
+f1tenth,F1TENTH autonomous racing,https://f1tenth.org,robotics,kyc,semi-annual,todo,p3,University-team registration
+duckietown-aido,AI Driving Olympics (Duckietown),https://www.duckietown.org,robotics,kyc,event-based,todo,p3,Sim-to-real driving challenges
+micromouse,Micromouse,https://www.micromouseonline.com,robotics,kyc,annual events,todo,p3,Maze-solver robotics; regional contests
+project-euler,Project Euler,https://projecteuler.net,algo,handle,continuous,todo,p3,Solve-count ladder since 2001
+codingame,CodinGame bot programming,https://www.codingame.com,bot-game,handle,24/7 rolling ladder,todo,p2,Wood-to-Legend leagues; C++/Rust supported
+screeps-world,Screeps: World,https://screeps.com,bot-game,handle,persistent MMO,todo,p3,JS/WASM autonomous empire
+screeps-arena,Screeps: Arena,https://arena.screeps.com,bot-game,handle,seasonal,todo,p3,Match-based RTS AI
+core-war,Core War / Koenigstuhl,https://corewar.co.uk,bot-game,handle,continuous,todo,p3,Redcode warriors; hill since 1984
+sc2-ai-arena,SC2 AI Arena,https://aiarena.net,bot-game,handle,24/7 elo ladder,todo,p3,StarCraft II bots
+sscait,SSCAIT,https://sscaitournament.com,bot-game,handle,24/7 ladder,todo,p3,Brood War bots; BWAPI C++
+robocode,Robocode,https://robocode.sourceforge.io,bot-game,handle,community hills,todo,p3,Java/.NET tank AI
+codeforces,Codeforces,https://codeforces.com,algo,handle,weekly contests,active,p2,Global Elo ladder since 2009
+atcoder,AtCoder,https://atcoder.jp,algo,handle,weekly contests,active,p2,Rating ladder since 2016; see also ahc row
+spoj,SPOJ,https://www.spoj.com,algo,handle,continuous,todo,p3,20k+ problems since 2004
+leetcode,LeetCode,https://leetcode.com,algo,handle,weekly contests,todo,p2,Contest ladder since 2015
+topcoder,Topcoder,https://www.topcoder.com,algo,handle,contests,todo,p3,Site alive; SRM ladder largely dormant; marathon matches occasionally
+kattis,Kattis,https://open.kattis.com,algo,handle,continuous,todo,p3,Global + regional scoreboards
+uva,UVa Online Judge,https://onlinejudge.org,algo,handle,continuous,todo,p3,ICPC archive since 1997
+timus,Timus,https://acm.timus.ru,algo,handle,continuous,todo,p3,Eastern European judge since 2000
+dmoj,DMOJ,https://dmoj.ca,algo,handle,continuous,todo,p3,Modern open-source judge
+codewars,Codewars,https://www.codewars.com,algo,handle,continuous,todo,p3,Kata + kyū/dan honors
+anarchy-golf,Anarchy Golf,https://golf.shinh.org,golf,handle,continuous,todo,p3,Byte golf since 2007; esoteric languages
+cgcc-koth,Code Golf StackExchange KotH,https://codegolf.stackexchange.com,golf,handle,continuous,todo,p3,User-invented turn games
+vimgolf,VimGolf,https://www.vimgolf.com,golf,handle,continuous,todo,p3,Fewest keystrokes
+hf-open-llm,Hugging Face Open LLM leaderboard,https://huggingface.co/open-llm-leaderboard,hub,handle,continuous,todo,p3,Open-weight model benchmark
+lmarena,LMArena (chatbot arena),https://lmarena.ai,hub,handle,continuous elo,todo,p3,Blind crowdsourced model battles
+fightingice,FightingICE,https://www.fightingice.com,bot-game,handle,annual + benchmark,todo,p3,Java fighting-game bots
+microrts,microRTS,https://github.com/santiontanon/microrts,bot-game,handle,continuous research,todo,p3,Deterministic RTS research ladder
+battlecode,Battlecode (MIT),https://battlecode.org,bot-game,handle,annual scrimmage ladder,todo,p2,Months-long ladder open to all
+cses,CSES problem set,https://cses.fi,algo,handle,continuous,todo,p3,Finnish algorithmic set
+exercism,Exercism,https://exercism.org,algo,handle,continuous,todo,p3,Test-driven tracks + mentoring
+codechef,CodeChef,https://www.codechef.com,algo,handle,monthly contests,todo,p3,Star-rated ladder since 2009
+numerai,Numerai tournament,https://numer.ai,quant,handle,weekly rolling,todo,p2,Obfuscated market data; stake NMR
+adventofcode,Advent of Code,https://adventofcode.com,algo,handle,annual december,todo,p2,25 daily puzzles; global speed board
+beecrowd,Beecrowd (ex-URI),https://www.beecrowd.com.br,algo,handle,continuous,todo,p3,2k+ problems since 2012
+checkio,CheckiO,https://checkio.org,algo,handle,continuous,todo,p3,Python/TS islands
+aizu-aoj,Aizu Online Judge,https://onlinejudge.u-aizu.ac.jp,algo,handle,continuous,todo,p3,Japanese university archive since 2004
+clash-of-code,Clash of Code,https://www.codingame.com,golf,handle,continuous 24/7,todo,p3,5-min duels: shortest/fastest/reverse
+luogu,Luogu,https://www.luogu.com.cn,algo,handle,continuous,todo,p3,Chinese judge with rating ladders
+codesignal,CodeSignal,https://codesignal.com,algo,handle,continuous,todo,p3,Arcade + practice XP
+poj,POJ (Peking University),https://poj.org,algo,handle,continuous,todo,p3,Early international judge
+weekly-challenge,The Weekly Challenge,https://theweeklychallenge.org,algo,handle,weekly,todo,p3,Perl/Raku/any-language two-problem weekly since 2019
+ludii,Ludii general game playing,https://ludii.games,bot-game,handle,ongoing benchmark,todo,p3,Agents evaluated across hundreds of board games
+cold-clear,Cold Clear Tetris benchmarks,https://github.com/MinusKelvin/cold-clear,bot-game,handle,open benchmark,todo,p3,Tetris engine benchmark ecosystem
+codeabbey,CodeAbbey,https://www.codeabbey.com,algo,handle,continuous,todo,p3,Solved-problem ladder since 2013
+rosettacode,Rosetta Code,https://rosettacode.org,algo,handle,continuous,todo,p3,Polyglot implementation across 900+ languages
+hackerearth,HackerEarth,https://www.hackerearth.com,algo,handle,monthly,todo,p3,Practice ladders + circuit
+hutter-prize,Hutter Prize,https://www.hutter1.net/prize,data,kyc,rolling,todo,p3,EUR 500k compression purse; open-source + legal identity
+arc-prize,ARC Prize,https://arcprize.org,data,kyc,annual,todo,p2,AGI abstract-reasoning benchmark; KYC + open-source for prizes
+sat-competition,SAT Competition,https://satcompetition.github.io,academic,kyc,annual,todo,p3,Solver benchmark; author attribution
+smt-comp,SMT-COMP,https://smtcomp.sourceforge.net,academic,kyc,annual,todo,p3,SMT solvers; published matrix
+mlperf,MLPerf (MLCommons),https://mlcommons.org,academic,kyc,recurring rounds,todo,p3,Verified corporate/academic sign-off
+kaggle,Kaggle,https://www.kaggle.com,data,kyc,rolling,todo,p2,Prize ladders need KYC; handle play otherwise; see lux-ai + aimo-prize
+drivendata,DrivenData,https://www.drivendata.org,data,kyc,recurring,todo,p3,Data science for social good
+zindi,Zindi,https://zindi.africa,data,kyc,rolling,todo,p3,African data science prizes
+sv-comp,SV-COMP,https://sv-comp.sosy-lab.org,academic,kyc,annual,todo,p3,Software verification tools
+termcomp,TermComp,https://termcomp.github.io,academic,kyc,annual,todo,p3,Termination provers
+minizinc,MiniZinc Challenge,https://www.minizinc.org/challenge,academic,kyc,annual,todo,p3,Constraint programming solvers
+maxsat-eval,MaxSAT Evaluation,https://maxsat-evaluations.github.io,academic,kyc,annual,todo,p3,MaxSAT solvers on industrial suites
+xcsp3,XCSP3 Competition,https://xcsp.org,academic,kyc,recurring,todo,p3,CSP solvers
+ipc-planning,IPC — International Planning Competition,https://www.icaps-conference.org,academic,kyc,biennial,todo,p3,Domain-independent planners
+casc,CASC — ATP competition,https://www.tptp.org,academic,kyc,annual,todo,p3,Theorem provers at CADE
+coco,CoCo — confluence competition,https://project-coco.uibk.ac.at,academic,kyc,annual,todo,p3,Rewriting + confluence tools
+qbfeval,QBFEVAL,https://www.qbfeval.org,academic,kyc,recurring,todo,p3,QBF solvers
+spec-cpu,SPEC CPU,https://www.spec.org,academic,kyc,recurring,todo,p3,Institutional member audit
+icpc,ICPC,https://icpc.global,academic,kyc,annual,todo,p3,University teams; enrollment verification
+ieeextreme,IEEEXtreme,https://ieeextreme.org,academic,kyc,annual 24h,todo,p3,IEEE student membership required
+robocup,RoboCup,https://www.robocup.org,robotics,kyc,annual,todo,p3,Sim + physical leagues; verified rosters
+darpa,DARPA AI challenges,https://www.darpa.mil,academic,kyc,periodic,todo,p3,US-entity vetting; background checks
+meta-hacker-cup,Meta Hacker Cup,https://www.facebookcodingcompetitions.com,algo,kyc,annual,todo,p2,Handles for rounds; ID for finals/prizes
+casp,CASP,https://predictioncenter.org,science,kyc,biennial,todo,p3,Protein structure prediction olympics
+physionet,PhysioNet Challenge,https://physionet.org/challenge,science,kyc,annual,todo,p3,Biomedical signal processing; code publication
+trec,TREC,https://trec.nist.gov,academic,kyc,annual,todo,p3,NIST IR evaluation
+waymo,Waymo Open Dataset challenges,https://waymo.com/open,academic,kyc,annual,todo,p3,AV perception + prediction
+nuscenes,nuScenes / nuPlan,https://www.nuscenes.org,academic,kyc,seasonal,todo,p3,AV planning + sensor fusion
+semeval,SemEval,https://alt.qcri.org/semeval,academic,kyc,recurring,todo,p3,NLP shared tasks; system papers
+conll,CoNLL shared tasks,https://www.conll.org,academic,kyc,annual,todo,p3,NLP parsing/tagging; peer-reviewed papers
+biocreative,BioCreative,https://biocreative.org,science,kyc,recurring,todo,p3,Biomedical text mining
+aicity,AI City Challenge,https://www.aicitychallenge.org,academic,kyc,annual,todo,p3,CVPR-workshop vision benchmarks
+chime,CHiME speech challenge,https://www.chimechallenge.org,academic,kyc,recurring,todo,p3,Speech recognition in noise
+clef,CLEF,https://www.clef-initiative.eu,academic,kyc,annual,todo,p3,European IR evaluation
+ioi,IOI,https://ioinformatics.org,academic,kyc,annual,todo,p3,Pre-university olympiad; national delegation
+abu-robocon,ABU Robocon,https://www.abu.org.my,robotics,kyc,annual,todo,p3,University robot teams
+deepracer,AWS DeepRacer League,,bot-game,handle,dormant,dormant,,League discontinued; service left AWS console Dec 15 2025
+google-code-jam,Google Code Jam / Hash Code / Kick Start,,algo,handle,dormant,dormant,,Cancelled 2023
+halite,Halite I-III,,bot-game,handle,dormant,dormant,,Archived 2016-2018
+terminal,Terminal (Correlation One),,bot-game,handle,dormant,dormant,,Wound down
+entelect,Entelect Challenge,,bot-game,handle,dormant,dormant,,Last ran ~2019
+pommerman,Pommerman,,bot-game,handle,dormant,dormant,,Defunct Bomberman AI arena
+hearthstone-ai,Hearthstone AI Competition,,bot-game,handle,dormant,dormant,,Dormant since ~2022; watch IEEE CoG
